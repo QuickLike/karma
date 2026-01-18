@@ -1,0 +1,63 @@
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# =========================
+# Gradle
+# =========================
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# =========================
+# Minecraft / Modding
+# =========================
+run/
+logs/
+crash-reports/
+world/
+saves/
+
+# Fabric / Forge cache
+.remapped/
+loom-cache/
+*.launch
+
+# =========================
+# Java
+# =========================
+*.class
+hs_err_pid*
+
+# =========================
+# IDE (дополнительно)
+# =========================
+.vscode/
+.settings/
+.classpath
+.project
+
+# =========================
+# Temporary files
+# =========================
+*.log
+*.tmp
+*.bak
+*.swp
+
+# =========================
+# Environment
+# =========================
+.env
+.env.*

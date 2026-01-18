@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "karma_mod",
+  "version": "${version}",
+  "name": "Karma Mod",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/karma_mod/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "ru.quickliker.karma_mod.client.KarmaModDataGenerator"
+    ],
+    "client": [
+      "ru.quickliker.karma_mod.client.KarmaModClient"
+    ],
+    "main": [
+      "ru.quickliker.karma_mod.KarmaMod"
+    ]
+  },
+  "mixins": [
+    "karma_mod.mixins.json",
+    {
+      "config": "karma_mod.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
